@@ -1,0 +1,6 @@
+lernstand.json
+hausaufgabe.json
+Resultate/
+__pycache__/
+.venv/
+.idea/
