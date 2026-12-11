@@ -5,8 +5,6 @@ Ein Lernprogramm für die Sekundarstufe I, mit dem Schülerinnen und Schüler de
 Projekt Applikation HS26, Medien und Informatik, PH St.Gallen
 Team: **Sarina Hasler** und **Tim Morosi**
 
-![Startseite](screenshots/01_startseite.png)
-
 ## Was die App kann
 
 **Zwei Richtungen**
@@ -23,14 +21,6 @@ Team: **Sarina Hasler** und **Tim Morosi**
 * Tipps direkt im Bild, jeder Tipp kostet 0,5 Punkte.
 * «Mein Stand» mit Wochenübersicht (Karten, Prozent, Prüfungszeit).
 * Sicht der Lehrperson: Klassenübersicht, Hausaufgaben erteilen, Resultate einzeln auswählen und als PDF speichern.
-
-| Graph zeichnen | Gleichung ablesen |
-| --- | --- |
-| ![Graph zeichnen](screenshots/04_graph_zeichnen_rueckmeldung.png) | ![Gleichung ablesen](screenshots/05_gleichung_ablesen_dreieck.png) |
-
-| Theorie | Lehrperson |
-| --- | --- |
-| ![Theorie](screenshots/08_theorie_linear.png) | ![Lehrperson](screenshots/10_lehrperson_auswahl.png) |
 
 ## Starten
 
